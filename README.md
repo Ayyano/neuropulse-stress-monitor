@@ -50,7 +50,7 @@ heart-rate (HR) and respiratory-rate (RR) signals from the public
 This repository reproduces that system, audits it under leakage-prone and
 leakage-free evaluation, contributes a tuned-XGBoost soft-voting ensemble,
 and extends it into a multimodal Advance System — with every number
-computed by the included code, none hand-typed.
+computed by the included code, traceable to the result files.
 
 <div align="center"><img src="assets/divider-v2.svg" alt="" width="100%"></div>
 
@@ -206,7 +206,9 @@ detailed advanced research report (Colab-generated PDFs).
 
 <div align="center"><img src="assets/divider-v2.svg" alt="" width="100%"></div>
 
-## 🎬 Watch the 3-minute explainer
+## 🎬 Watch the explainer
+
+> 🔊 Players start muted — tap unmute for the voiceover. If a player is slow on mobile, use the download links below.
 
 **🇬🇧 English version (3:01)**
 
@@ -283,7 +285,7 @@ Details and expected outputs: [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.m
 </div>
 
 <details>
-<summary><b>Full file tree (text version)</b></summary>
+<summary><b>File tree (text version)</b></summary>
 
 ```text
 neuropulse-stress-monitor/

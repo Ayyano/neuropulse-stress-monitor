@@ -1,5 +1,11 @@
 # Methodology
 
+> **NeuroPulse** · Leakage-aware agentic AI stress monitoring
+> **Lead Contributor:** Mr Muhammad Ayan Ali · **Co-contributor:** Umar Nasir · **Supervisor:** Prof. Didar Hussain
+> **Base paper:** Iqbal, Curry & Ullah (2026), *Agentic AI System for Stress Monitoring: A Multi-agent Healthcare Crew* — [doi:10.1007/s44196-026-01215-0](https://doi.org/10.1007/s44196-026-01215-0)
+> **Repository:** https://github.com/Ayyano/neuropulse-stress-monitor · **Live app:** https://neuropulse-stress-monitorg.streamlit.app
+
+
 ## Base system (faithful reproduction)
 
 Following Iqbal, Curry & Ullah (2026): HR + respiratory-rate signals from
@@ -36,3 +42,9 @@ reporting stay identical to the base system so the model change is isolated.
 Metrics throughout: Accuracy, Precision, Recall, F1-score, ROC-AUC, plus the
 majority-class baseline. Leakage is only identified and measured; it is never
 used for a final claim, and no result is manipulated or inflated.
+
+---
+
+**NeuroPulse documentation:** [Methodology](METHODOLOGY.md) · [Results](RESULTS.md) · [Reproducibility](REPRODUCIBILITY.md) · [Deployment](DEPLOYMENT.md) · [Ethics & Limitations](ETHICS_AND_LIMITATIONS.md) · [← Back to README](../README.md)
+
+*Mr Muhammad Ayan Ali (Lead Contributor) · Umar Nasir (Co-contributor) · Supervisor: Prof. Didar Hussain. Research prototype — not a medical device.*

@@ -59,8 +59,8 @@ A Multi-agent Healthcare Crew*:
 
 - Random Forest within-participant mean accuracy: **92.10%**
 - AdaBoost (practical) within-participant mean accuracy: **84.47%**
-- Random Forest pooled random split: **73.69%** (participant leakage)
-- Random Forest held-out participants: **58.96%**
+- Random Forest pooled random split: **73.79%** (participant leakage)
+- Random Forest held-out participants: **57.56% (canonical leakage-free base RF; see docs/RESULTS.md)**
 
 Pooled models generalize poorly to unseen people. Within-participant
 results are personalized. Research/monitoring only — not diagnosis.
@@ -118,43 +118,3 @@ training it), dynamic thresholding, participant train/test, sequence
 parsing, Ollama-offline fallback labelling, PDF generation, charts, and
 Dash app import/layout. They do not require Ollama.
 
-## Update: mera design/report + meri XGBoost strategies preserve
-
-User clarification ke baad app update kiya gaya hai:
-
-### Mera preserve kiya gaya
-- NeuroPulse calm/private earthy design: cream `#FAF6EF`, beige `#F2E9DB`,
-  forest `#213B30`, sage, glass panels, pill topbar, KPI cards
-- Mera executive-summary / pathology-style report design, lekin honestly
-  sirf HR/RR par adapt kiya gaya hai
-- XGBoost, XGBoost + GridSearchCV tuning, LightGBM, ExtraTrees,
-  HistGradientBoosting
-- Soft-voting ensemble aur stacking ensemble
-- Ablation: raw HR/RR vs engineered causal rolling/delta features
-- 70/30 aur 80/20 splits, StratifiedKFold CV reporting
-- Benchmark button: RF + XGBoost + Soft Voting, dono feature tracks,
-  dono splits, aur CV — sab actual computed numbers
-
-### Base paper jaisa same
-- Exact dataset: https://github.com/italha-d/Stress-Predict-Dataset
-- Sirf 2 agents: Model Agent + Clinical Summary Agent
-- HR + respiratory rate, RF 100 trees, AdaBoost options including 50,000
-- Dynamic 3-section threshold
-- Dash, Matplotlib/Seaborn, ReportLab, Ollama Mistral with labelled fallback
-
-### Numbers ke baare mein important note
-Base paper se "5 number zyada" karne ke liye koi metric hard-code,
-inflate ya adjust nahi kiya gaya. Engineered features + XGBoost/ensemble
-legitimate tareeqe se try kiye ja sakte hain, aur app jo actual accuracy/
-F1/AUC compute karega wohi report hoga. Agar honest result base paper se
-kam ya zyada aaye, wohi likha jayega.
-
-### HR/RR-only honesty
-Real combined dataset mein EDA, skin temperature, PSS aur STAI values
-nahi hain. Is liye pathology panel/KPI/report mein woh invent nahi kiye
-gaye; sirf HR, respiratory rate, predicted stress, threshold aur actual
-computed metrics dikhaye jate hain.
-
-Primary model/feature constants `agents.py` mein
-`PRIMARY_MODEL_KEY` / `PRIMARY_FEATURE_MODE` se baad mein set kiye ja
-sakte hain jab honest benchmark final ho.
