@@ -1,6 +1,6 @@
 <div align="center">
 
-![NeuroPulse — Leakage-Aware Agentic Stress Monitoring](assets/banner.svg)
+![NeuroPulse — Leakage-Aware Agentic Stress Monitoring](assets/banner.svg?v=2)
 
 ### A two-agent AI system for physiological stress monitoring — reproduced, audited for data leakage, and advanced.
 
