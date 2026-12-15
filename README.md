@@ -301,7 +301,7 @@ neuropulse-stress-monitor/
 ## Roadmap
 
 <div align="center">
-<img src="assets/roadmap.svg" alt="NeuroPulse roadmap — four milestones" width="980">
+<img src="assets/roadmap-journey.svg" alt="NeuroPulse roadmap — four milestones" width="980">
 </div>
 
 - [ ] Multi-seed participant splits with confidence intervals
