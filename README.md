@@ -300,6 +300,10 @@ neuropulse-stress-monitor/
 
 ## Roadmap
 
+<div align="center">
+<img src="assets/roadmap.svg" alt="NeuroPulse roadmap — four milestones" width="980">
+</div>
+
 - [ ] Multi-seed participant splits with confidence intervals
 - [ ] Serve the multimodal Advance System in the live app
 - [ ] On-device / wearable streaming inference
