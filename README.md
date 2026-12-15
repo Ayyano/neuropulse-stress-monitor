@@ -57,7 +57,7 @@ computed by the included code, none hand-typed.
 ## At a glance
 
 <div align="center">
-<img src="assets/at-a-glance.svg" alt="NeuroPulse at a glance — illustrated summary" width="980">
+<img src="assets/at-a-glance-cards.svg" alt="NeuroPulse at a glance — illustrated summary" width="980">
 </div>
 
 <details>
