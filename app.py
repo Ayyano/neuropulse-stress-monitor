@@ -1,7 +1,23 @@
+"""
+NeuroPulse Streamlit application (deploy-ready entrypoint).
+
+Contribution & justification: Muhammad Ayan Ali & Umar Nasir
+Supervisor: Prof. Didar Hussain
+
+Scope note (viva honesty): this app serves the PROPOSED HR/RR system
+(Random Forest + tuned XGBoost Soft Voting, two agents, dynamic threshold),
+evaluated leakage-free on held-out participants. The multimodal Advance
+System (EDA/TEMP + personalised deltas + smoothing + train-selected
+threshold) is evaluated in experiments/ and reports/; EDA, skin temperature,
+PSS and STAI values entered here are contextual Q&A inputs, not model
+features. The displayed stress index is a disclosed heuristic blend
+(0.65 x peak + 0.35 x mean model probability over the 4 phase points),
+not a calibrated probability or medical diagnosis.
+"""
 import io
 import os
 import time
-import glob
+from xml.sax.saxutils import escape as xml_escape
 import uuid
 from datetime import datetime
 import requests
@@ -532,7 +548,7 @@ GROUP = "Participant"
 PRIMARY_TEST_SIZE = 0.30
 DATA_URL = (
     "https://raw.githubusercontent.com/italha-d/Stress-Predict-Dataset/"
-    "main/Processed_data/Improved_All_Combined_hr_rsp_binary.csv"
+    "f49d2eae603f90c3f0140fbbbae7c0480d651023/Processed_data/Improved_All_Combined_hr_rsp_binary.csv"
 )
 
 # -----------------------------------------------------------------------------
@@ -647,19 +663,26 @@ class ClinicalSummaryAgent:
             f"abnormal pattern: {assessment['abnormal_stress']}. "
             "Write a structured clinical summary with interpretation and stress-management recommendations."
         )
-        if self.use_ollama:
+        if self.use_ollama and not self.ollama_url.startswith(
+            ("http://localhost", "http://127.0.0.1")
+        ):
+            fallback_note = (
+                "Ollama endpoint restricted to localhost for safety; "
+                "structured template below is NOT LLM-generated.\n\n"
+            )
+        elif self.use_ollama:
             try:
                 r = requests.post(
                     self.ollama_url,
-                    timeout=60,
+                    timeout=10,
                     json={"model": self.model, "prompt": prompt, "stream": False},
                 )
                 r.raise_for_status()
                 return {"source": f"Mistral via Ollama ({self.ollama_url})", "text": r.json()["response"]}
             except Exception as exc:
-                fallback_note = f"Ollama unavailable ({exc}); using structured clinical fallback.\n\n"
+                fallback_note = f"Ollama unavailable ({exc}); structured template below is NOT LLM-generated.\n\n"
         else:
-            fallback_note = ""
+            fallback_note = "Structured template summary — NOT LLM-generated (enable local Ollama/Mistral for LLM text).\n\n"
 
         if assessment["abnormal_stress"]:
             interpretation = (
@@ -702,10 +725,10 @@ class ClinicalSummaryAgent:
 # -----------------------------------------------------------------------------
 @st.cache_data(show_spinner=False)
 def load_dataset():
-    local_candidates = (
-        ["Improved_All_Combined_hr_rsp_binary.csv"]
-        + glob.glob("**/Improved_All_Combined_hr_rsp_binary.csv", recursive=True)
-    )
+    local_candidates = [
+        "data/Improved_All_Combined_hr_rsp_binary.csv",
+        "Improved_All_Combined_hr_rsp_binary.csv",
+    ]
     local_candidates = [p for p in local_candidates if os.path.exists(p)]
     if local_candidates:
         df = pd.read_csv(local_candidates[0])
@@ -734,14 +757,14 @@ def train_neuropulse_engine(run_grid_search: bool = False):
     if run_grid_search:
         grid = GridSearchCV(
             make_pipeline(proposed_xgboost()),
-            {"model__max_depth": [3, 5], "model__learning_rate": [0.05, 0.10]},
+            {"model__max_depth": [3, 4], "model__learning_rate": [0.05, 0.08]},
             cv=GroupKFold(3),
             scoring="f1",
         )
         grid.fit(X_train, y_train, groups=train_groups)
         best_xgb_params = {k.replace("model__", ""): v for k, v in grid.best_params_.items()}
     else:
-        best_xgb_params = {"max_depth": 3, "learning_rate": 0.05}
+        best_xgb_params = {"max_depth": 4, "learning_rate": 0.08}  # tuned in research notebook (grouped CV)
 
     rf_pipe = make_pipeline(base_random_forest()).fit(X_train, y_train)
     xgb_pipe = make_pipeline(proposed_xgboost(**best_xgb_params)).fit(X_train, y_train)
@@ -847,7 +870,7 @@ def build_one_page_clinical_pdf(qna: dict, analysis: dict) -> bytes:
     status_bg = RED_DARK if analysis["is_stress"] else GREEN_DARK
 
     info_tbl = Table([[
-        Paragraph(f"<b>Patient Name / ID:</b> {qna['name']}<br/><b>Patient Token:</b> {qna['token']}", s_meta),
+        Paragraph(f"<b>Patient Name / ID:</b> {xml_escape(str(qna['name']))}<br/><b>Patient Token:</b> {xml_escape(str(qna['token']))}", s_meta),
         Paragraph(f"<b>Age / Gender:</b> {qna['age']} yrs / {qna['gender']}<br/><b>Patient Visit:</b> {qna['visit']}", s_meta),
         Paragraph(f"<b>Test Date:</b> {analysis['test_date']}<br/><b>Status:</b> Verified", s_meta),
         Paragraph(f"<b>{status_title}</b><br/><font size='6.5'>Normal: 0% - 49% | Stress: 50%+</font>", s_badge),
@@ -1042,8 +1065,6 @@ def run_patient_analysis(qna: dict, engine: dict, model_agent: ModelAgent) -> di
     peak_ml_prob = float(np.max(vote_probs[1:]))
     mean_ml_prob = float(np.mean(vote_probs))
     stress_index_pct = float(np.clip((0.65 * peak_ml_prob + 0.35 * mean_ml_prob) * 100.0, 0.0, 99.9))
-    if qna["pss"] >= 20 and qna["eda"] >= 3.0 and stress_index_pct < 50.0:
-        stress_index_pct = min(99.5, stress_index_pct * 0.6 + 45.0)
     is_stress = stress_index_pct >= 50.0
 
     deltas = {
@@ -1470,6 +1491,10 @@ with tab_session:
                     "respr": pd.to_numeric(raw_df[rr_col], errors="coerce"),
                 })
                 session_df["Time"] = raw_df[time_col] if time_col != "(Row Index)" else np.arange(len(raw_df))
+                session_df = session_df.dropna(subset=["HR", "respr"]).head(200_000).reset_index(drop=True)
+                if len(session_df) < 3:
+                    st.warning("Uploaded CSV needs at least 3 numeric HR/respiratory-rate rows.")
+                    session_df = None
                 subject_label = uploaded.name
         else:
             pid = st.selectbox("Choose Held-Out Test Participant", engine["test_participants"])
@@ -1543,7 +1568,7 @@ st.markdown(
     """
     <div class="research-footer">
       <b>NeuroPulse Research Companion</b> · Leakage-Free Two-Agent Stress Monitoring System (Random Forest + Tuned XGBoost Soft Voting) ·
-      Trained on the Stress-Predict Dataset · For academic research and personal wellness awareness only (not a medical diagnosis).
+      By Muhammad Ayan Ali &amp; Umar Nasir · Supervisor: Prof. Didar Hussain · Trained on the Stress-Predict Dataset · For academic research and personal wellness awareness only (not a medical diagnosis).
     </div>
     """,
     unsafe_allow_html=True,
