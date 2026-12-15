@@ -332,7 +332,7 @@ neuropulse-stress-monitor/
 ## Citation
 
 <div align="center">
-<img src="assets/citation-v4.svg" alt="How to cite — base paper, dataset and this repository" width="100%">
+<img src="assets/citation-v5.svg" alt="How to cite — base paper, dataset and this repository" width="100%">
 </div>
 
 If you use this work, please cite the base paper, the dataset, and this repository:
@@ -355,6 +355,12 @@ If you use this work, please cite the base paper, the dataset, and this reposito
   pages   = {8135},
   year    = {2022},
   doi     = {10.3390/s22218135}
+}
+@software{neuropulse2026,
+  title   = {NeuroPulse: Leakage-Aware Agentic AI Stress Monitoring},
+  author  = {MUHAMMAD AYAN ALI and UMAR NASIR},
+  year    = {2026},
+  url     = {https://github.com/Ayyano/neuropulse-stress-monitor}
 }
 ```
 
