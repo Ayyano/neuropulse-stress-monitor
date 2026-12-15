@@ -56,6 +56,13 @@ computed by the included code, none hand-typed.
 
 ## At a glance
 
+<div align="center">
+<img src="assets/at-a-glance.svg" alt="NeuroPulse at a glance — illustrated summary" width="980">
+</div>
+
+<details>
+<summary><b>At a glance as a table (text version)</b></summary>
+
 | | |
 |---|---|
 | 🎯 **Problem** | Wearable stress detection that generalises to *unseen people*, not just unseen rows |
@@ -64,6 +71,8 @@ computed by the included code, none hand-typed.
 | 📈 **Advance System** | HR + RR + EDA + TEMP, personalised baseline deltas, soft voting, causal smoothing |
 | 🏆 **Best leakage-free** | **F1 0.452 · ROC-AUC 0.631** — ahead of base-paper RF on *every* metric |
 | 🚀 **Deliverables** | Live Streamlit app · Dash clinical UI · Colab notebooks · PDF reports · raw result CSVs |
+
+</details>
 
 <div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
 
