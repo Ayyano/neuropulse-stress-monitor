@@ -79,7 +79,7 @@ computed by the included code, none hand-typed.
 ## Headline results
 
 <div align="center">
-<img src="assets/headline-results.svg" alt="Headline results — three evaluation regimes illustrated" width="980">
+<img src="assets/headline-diagram.svg" alt="Headline results — three evaluation regimes illustrated" width="980">
 </div>
 
 Three evaluation regimes, reported separately and never mixed:
