@@ -220,6 +220,8 @@ Download: [English MP4](assets/NeuroPulse-Research-Sketchbook-Explainer.mp4) · 
 
 ## 📓 Notebook — anyone can run it
 
+![Notebook — anyone can run it](assets/notebook-v1.svg)
+
 The complete research notebook is included in this repository and runs
 end-to-end on **free Google Colab** — no setup, no paid GPU, no local
 installation. Students, researchers and reviewers can open it, press
