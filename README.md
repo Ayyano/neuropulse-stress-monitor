@@ -190,14 +190,14 @@ threshold belong **only** to the Advance System.
 <table>
 <tr>
 <td align="center" width="50%"><img src="assets/figures/fig_base_vs_advance.png" alt="Base vs Advance comparison"><br><b>Base vs Advance</b> — leakage-free held-out participants</td>
-<td align="center" width="50%"><img src="assets/figures/fig_leakage_inflation.png" alt="Leakage inflation"><br><b>Leakage inflation</b> — random split vs held-out participants</td>
+<td align="center" width="50%"><img src="assets/figures/fig_leakage_inflation.png?v=3" alt="Leakage inflation"><br><b>Leakage inflation</b> — random split vs held-out participants</td>
 </tr>
 <tr>
 <td align="center"><img src="assets/figures/fig_roc.png" alt="ROC curves"><br><b>ROC curves</b> — Advance AUC 0.631 vs base RF 0.518</td>
 <td align="center"><img src="assets/figures/fig_confusion.png" alt="Confusion matrix"><br><b>Confusion matrix</b> — Advance System, held-out test set</td>
 </tr>
 <tr>
-<td align="center" colspan="2"><img src="assets/figures/fig_ablation.png" alt="Signal ablation" width="70%"><br><b>Signal ablation</b> — added signals raise F1/ROC-AUC as recall rises</td>
+<td align="center" colspan="2"><img src="assets/figures/fig_ablation.png?v=3" alt="Signal ablation" width="70%"><br><b>Signal ablation</b> — added signals raise F1/ROC-AUC as recall rises</td>
 </tr>
 </table>
 
