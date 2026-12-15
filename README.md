@@ -235,6 +235,8 @@ in this project.
 
 </div>
 
+![Pick your notebook](assets/notebooks-v1.svg)
+
 | Notebook | What it does |
 |---|---|
 | [`NeuroPulse_Complete_Advance_System.ipynb`](experiments/notebooks/NeuroPulse_Complete_Advance_System.ipynb) | Full pipeline: dataset → base system → leakage-prone vs leakage-free → proposed ensemble → Advance System → comparison table + both PDF reports (executed outputs retained) |
