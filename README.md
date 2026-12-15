@@ -183,6 +183,10 @@ threshold belong **only** to the Advance System.
 
 ## Evidence gallery
 
+<div align="center">
+<img src="assets/evidence-gallery.svg" alt="Evidence gallery guide — what to look for in each figure" width="980">
+</div>
+
 <table>
 <tr>
 <td align="center" width="50%"><img src="assets/figures/fig_base_vs_advance.png" alt="Base vs Advance comparison"><br><b>Base vs Advance</b> — leakage-free held-out participants</td>
