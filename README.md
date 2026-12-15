@@ -2,7 +2,7 @@
 
 ![NeuroPulse — Leakage-Aware Agentic Stress Monitoring](assets/hero-final-v3.svg)
 
-![NeuroPulse principles](assets/typing-v3.svg)
+![NeuroPulse principles](assets/typing-v4.svg)
 
 ### A two-agent AI system for physiological stress monitoring — reproduced, audited for data leakage, and advanced.
 
@@ -314,7 +314,7 @@ neuropulse-stress-monitor/
 ## Citation
 
 <div align="center">
-<img src="assets/citation-v3.svg" alt="How to cite — base paper, dataset and this repository" width="980">
+<img src="assets/citation-v4.svg" alt="How to cite — base paper, dataset and this repository" width="980">
 </div>
 
 If you use this work, please cite the base paper, the dataset, and this repository:
