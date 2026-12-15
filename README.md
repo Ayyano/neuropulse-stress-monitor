@@ -111,7 +111,7 @@ Three evaluation regimes, reported separately and never mixed:
 ## System architecture
 
 <div align="center">
-<img src="assets/architecture-animated.svg" alt="NeuroPulse system architecture — illustrated step by step" width="980">
+<img src="assets/architecture-diagram.svg" alt="NeuroPulse system architecture — illustrated step by step" width="980">
 </div>
 
 <details>
@@ -177,8 +177,6 @@ threshold belong **only** to the Advance System.
 
 📄 Full reports: [`reports/`](reports/) — Base vs Advance comparison and the
 detailed advanced research report (Colab-generated PDFs).
-
-<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
 
 <div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
 
