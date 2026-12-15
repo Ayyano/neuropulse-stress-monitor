@@ -110,6 +110,13 @@ Three evaluation regimes, reported separately and never mixed:
 
 ## System architecture
 
+<div align="center">
+<img src="assets/architecture-animated.svg" alt="NeuroPulse system architecture — illustrated step by step" width="980">
+</div>
+
+<details>
+<summary><b>Architecture as Mermaid diagram (text version)</b></summary>
+
 ```mermaid
 flowchart LR
     subgraph Signals["Physiological signals"]
@@ -130,6 +137,8 @@ flowchart LR
     CA --> UI["Streamlit / Dash UI"]
     CA --> PDF["1-page clinical PDF<br/>(ReportLab)"]
 ```
+
+</details>
 
 Base and proposed systems use HR + RR exactly as in the base paper.
 EDA/TEMP, baseline deltas, causal smoothing and the training-selected
@@ -170,6 +179,34 @@ threshold belong **only** to the Advance System.
 detailed advanced research report (Colab-generated PDFs).
 
 <div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
+
+<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
+
+## 📓 Notebook — anyone can run it
+
+The complete research notebook is included in this repository and runs
+end-to-end on **free Google Colab** — no setup, no paid GPU, no local
+installation. Students, researchers and reviewers can open it, press
+**Runtime → Run all**, and reproduce every number, figure and PDF report
+in this project.
+
+<div align="center">
+
+[![Open in Colab](https://img.shields.io/badge/▶_Open_Notebook_in-Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/Ayyano/neuropulse-stress-monitor/blob/main/experiments/notebooks/NeuroPulse_Complete_Advance_System.ipynb)
+[![Download Notebook](https://img.shields.io/badge/⬇_Download-.ipynb-1D4A36?style=for-the-badge)](experiments/notebooks/NeuroPulse_Complete_Advance_System.ipynb)
+
+</div>
+
+| Notebook | What it does |
+|---|---|
+| [`NeuroPulse_Complete_Advance_System.ipynb`](experiments/notebooks/NeuroPulse_Complete_Advance_System.ipynb) | Full pipeline: dataset → base system → leakage-prone vs leakage-free → proposed ensemble → Advance System → comparison table + both PDF reports (executed outputs retained) |
+| [`NeuroPulse_Leakage_vs_LeakageFree_Lightweight.ipynb`](experiments/notebooks/NeuroPulse_Leakage_vs_LeakageFree_Lightweight.ipynb) | Lightweight leakage study that finishes comfortably on free Colab |
+
+> [!TIP]
+> Using **NotebookLM** or another AI study tool? Download the notebook and
+> the PDF reports from [`reports/`](reports/) and upload them as sources —
+> the methodology, results and limitations are all documented for citation.
+
 
 ## Quick start
 
