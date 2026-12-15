@@ -2,7 +2,7 @@
 
 ![NeuroPulse — Leakage-Aware Agentic Stress Monitoring](assets/hero-animated.svg)
 
-![NeuroPulse principles](assets/typing.svg)
+![NeuroPulse principles](assets/typing-strip.svg)
 
 ### A two-agent AI system for physiological stress monitoring — reproduced, audited for data leakage, and advanced.
 
@@ -80,7 +80,7 @@ Three evaluation regimes, reported separately and never mixed:
 | Personalised within-participant (mean) | Random Forest / ExtraTrees | 92.10% / 92.19% | — | — | 0.877 / 0.878 | 0.970 |
 
 <div align="center">
-<img src="assets/stats-animated.svg" alt="Animated leakage-free ROC-AUC comparison" width="980">
+<img src="assets/stats-bars.svg" alt="Animated leakage-free ROC-AUC comparison" width="980">
 </div>
 
 > [!NOTE]
