@@ -2,7 +2,7 @@
 
 ![NeuroPulse — Leakage-Aware Agentic Stress Monitoring](assets/hero-final.svg)
 
-![NeuroPulse principles](assets/typing-strip.svg)
+![NeuroPulse principles](assets/typing-v2.svg)
 
 ### A two-agent AI system for physiological stress monitoring — reproduced, audited for data leakage, and advanced.
 
@@ -52,12 +52,12 @@ leakage-free evaluation, contributes a tuned-XGBoost soft-voting ensemble,
 and extends it into a multimodal Advance System — with every number
 computed by the included code, none hand-typed.
 
-<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
+<div align="center"><img src="assets/divider-v2.svg" alt="" width="980"></div>
 
 ## At a glance
 
 <div align="center">
-<img src="assets/at-a-glance-cards.svg" alt="NeuroPulse at a glance — illustrated summary" width="980">
+<img src="assets/at-a-glance-v2.svg" alt="NeuroPulse at a glance — illustrated summary" width="980">
 </div>
 
 <details>
@@ -74,12 +74,12 @@ computed by the included code, none hand-typed.
 
 </details>
 
-<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
+<div align="center"><img src="assets/divider-v2.svg" alt="" width="980"></div>
 
 ## Headline results
 
 <div align="center">
-<img src="assets/headline-diagram.svg" alt="Headline results — three evaluation regimes illustrated" width="980">
+<img src="assets/headline-v2.svg" alt="Headline results — three evaluation regimes illustrated" width="980">
 </div>
 
 Three evaluation regimes, reported separately and never mixed:
@@ -93,7 +93,7 @@ Three evaluation regimes, reported separately and never mixed:
 | Personalised within-participant (mean) | Random Forest / ExtraTrees | 92.10% / 92.19% | — | — | 0.877 / 0.878 | 0.970 |
 
 <div align="center">
-<img src="assets/stats-bars.svg" alt="Animated leakage-free ROC-AUC comparison" width="980">
+<img src="assets/stats-v2.svg" alt="Animated leakage-free ROC-AUC comparison" width="980">
 </div>
 
 > [!NOTE]
@@ -106,12 +106,12 @@ Three evaluation regimes, reported separately and never mixed:
 > Full tables: [`docs/RESULTS.md`](docs/RESULTS.md) ·
 > raw values: [`results/all_experiment_results.csv`](results/all_experiment_results.csv)
 
-<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
+<div align="center"><img src="assets/divider-v2.svg" alt="" width="980"></div>
 
 ## What we contributed
 
 <div align="center">
-<img src="assets/contributions.svg" alt="What we contributed — illustrated summary" width="980">
+<img src="assets/contributions-v2.svg" alt="What we contributed — illustrated summary" width="980">
 </div>
 
 <details>
@@ -128,12 +128,12 @@ Three evaluation regimes, reported separately and never mixed:
 
 </details>
 
-<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
+<div align="center"><img src="assets/divider-v2.svg" alt="" width="980"></div>
 
 ## System architecture
 
 <div align="center">
-<img src="assets/architecture-diagram.svg" alt="NeuroPulse system architecture — illustrated step by step" width="980">
+<img src="assets/architecture-v2.svg" alt="NeuroPulse system architecture — illustrated step by step" width="980">
 </div>
 
 <details>
@@ -166,7 +166,7 @@ Base and proposed systems use HR + RR exactly as in the base paper.
 EDA/TEMP, baseline deltas, causal smoothing and the training-selected
 threshold belong **only** to the Advance System.
 
-<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
+<div align="center"><img src="assets/divider-v2.svg" alt="" width="980"></div>
 
 ## Live application
 
@@ -179,12 +179,12 @@ threshold belong **only** to the Advance System.
 > The deployed app serves the proposed HR/RR system. The multimodal Advance
 > System is evaluated in the notebooks and reports.
 
-<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
+<div align="center"><img src="assets/divider-v2.svg" alt="" width="980"></div>
 
 ## Evidence gallery
 
 <div align="center">
-<img src="assets/evidence-gallery.svg" alt="Evidence gallery guide — what to look for in each figure" width="980">
+<img src="assets/evidence-v2.svg" alt="Evidence gallery guide — what to look for in each figure" width="980">
 </div>
 
 <table>
@@ -204,7 +204,7 @@ threshold belong **only** to the Advance System.
 📄 Full reports: [`reports/`](reports/) — Base vs Advance comparison and the
 detailed advanced research report (Colab-generated PDFs).
 
-<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
+<div align="center"><img src="assets/divider-v2.svg" alt="" width="980"></div>
 
 ## 📓 Notebook — anyone can run it
 
@@ -263,7 +263,7 @@ Details and expected outputs: [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.m
 ## Repository structure
 
 <div align="center">
-<img src="assets/repo-map.svg" alt="Repository map — where everything lives" width="980">
+<img src="assets/repo-map-v2.svg" alt="Repository map — where everything lives" width="980">
 </div>
 
 <details>
@@ -301,7 +301,7 @@ neuropulse-stress-monitor/
 ## Roadmap
 
 <div align="center">
-<img src="assets/roadmap-journey.svg" alt="NeuroPulse roadmap — four milestones" width="980">
+<img src="assets/roadmap-v2.svg" alt="NeuroPulse roadmap — four milestones" width="980">
 </div>
 
 - [ ] Multi-seed participant splits with confidence intervals
@@ -309,12 +309,12 @@ neuropulse-stress-monitor/
 - [ ] On-device / wearable streaming inference
 - [ ] External validation on an independent cohort
 
-<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
+<div align="center"><img src="assets/divider-v2.svg" alt="" width="980"></div>
 
 ## Citation
 
 <div align="center">
-<img src="assets/citation.svg" alt="How to cite — base paper, dataset and this repository" width="980">
+<img src="assets/citation-v2.svg" alt="How to cite — base paper, dataset and this repository" width="980">
 </div>
 
 If you use this work, please cite the base paper, the dataset, and this repository:
@@ -353,7 +353,7 @@ Repository citation metadata: [`CITATION.cff`](CITATION.cff)
 ## Disclaimer
 
 <div align="center">
-<img src="assets/disclaimer.svg" alt="Disclaimer — research prototype, not a medical device" width="980">
+<img src="assets/disclaimer-v2.svg" alt="Disclaimer — research prototype, not a medical device" width="980">
 </div>
 
 NeuroPulse is a research prototype for academic study and personal wellness
