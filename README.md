@@ -1,8 +1,8 @@
 <div align="center">
 
-![NeuroPulse — Leakage-Aware Agentic Stress Monitoring](assets/hero-final.svg)
+![NeuroPulse — Leakage-Aware Agentic Stress Monitoring](assets/hero-final-v3.svg)
 
-![NeuroPulse principles](assets/typing-v2.svg)
+![NeuroPulse principles](assets/typing-v3.svg)
 
 ### A two-agent AI system for physiological stress monitoring — reproduced, audited for data leakage, and advanced.
 
@@ -57,7 +57,7 @@ computed by the included code, none hand-typed.
 ## At a glance
 
 <div align="center">
-<img src="assets/at-a-glance-v2.svg" alt="NeuroPulse at a glance — illustrated summary" width="980">
+<img src="assets/at-a-glance-v3.svg" alt="NeuroPulse at a glance — illustrated summary" width="980">
 </div>
 
 <details>
@@ -79,7 +79,7 @@ computed by the included code, none hand-typed.
 ## Headline results
 
 <div align="center">
-<img src="assets/headline-v2.svg" alt="Headline results — three evaluation regimes illustrated" width="980">
+<img src="assets/headline-v3.svg" alt="Headline results — three evaluation regimes illustrated" width="980">
 </div>
 
 Three evaluation regimes, reported separately and never mixed:
@@ -93,7 +93,7 @@ Three evaluation regimes, reported separately and never mixed:
 | Personalised within-participant (mean) | Random Forest / ExtraTrees | 92.10% / 92.19% | — | — | 0.877 / 0.878 | 0.970 |
 
 <div align="center">
-<img src="assets/stats-v2.svg" alt="Animated leakage-free ROC-AUC comparison" width="980">
+<img src="assets/stats-v3.svg" alt="Animated leakage-free ROC-AUC comparison" width="980">
 </div>
 
 > [!NOTE]
@@ -111,7 +111,7 @@ Three evaluation regimes, reported separately and never mixed:
 ## What we contributed
 
 <div align="center">
-<img src="assets/contributions-v2.svg" alt="What we contributed — illustrated summary" width="980">
+<img src="assets/contributions-v3.svg" alt="What we contributed — illustrated summary" width="980">
 </div>
 
 <details>
@@ -133,7 +133,7 @@ Three evaluation regimes, reported separately and never mixed:
 ## System architecture
 
 <div align="center">
-<img src="assets/architecture-v2.svg" alt="NeuroPulse system architecture — illustrated step by step" width="980">
+<img src="assets/architecture-v3.svg" alt="NeuroPulse system architecture — illustrated step by step" width="980">
 </div>
 
 <details>
@@ -184,7 +184,7 @@ threshold belong **only** to the Advance System.
 ## Evidence gallery
 
 <div align="center">
-<img src="assets/evidence-v2.svg" alt="Evidence gallery guide — what to look for in each figure" width="980">
+<img src="assets/evidence-v3.svg" alt="Evidence gallery guide — what to look for in each figure" width="980">
 </div>
 
 <table>
@@ -263,7 +263,7 @@ Details and expected outputs: [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.m
 ## Repository structure
 
 <div align="center">
-<img src="assets/repo-map-v2.svg" alt="Repository map — where everything lives" width="980">
+<img src="assets/repo-map-v3.svg" alt="Repository map — where everything lives" width="980">
 </div>
 
 <details>
@@ -301,7 +301,7 @@ neuropulse-stress-monitor/
 ## Roadmap
 
 <div align="center">
-<img src="assets/roadmap-v2.svg" alt="NeuroPulse roadmap — four milestones" width="980">
+<img src="assets/roadmap-v3.svg" alt="NeuroPulse roadmap — four milestones" width="980">
 </div>
 
 - [ ] Multi-seed participant splits with confidence intervals
@@ -314,7 +314,7 @@ neuropulse-stress-monitor/
 ## Citation
 
 <div align="center">
-<img src="assets/citation-v2.svg" alt="How to cite — base paper, dataset and this repository" width="980">
+<img src="assets/citation-v3.svg" alt="How to cite — base paper, dataset and this repository" width="980">
 </div>
 
 If you use this work, please cite the base paper, the dataset, and this repository:
@@ -353,7 +353,7 @@ Repository citation metadata: [`CITATION.cff`](CITATION.cff)
 ## Disclaimer
 
 <div align="center">
-<img src="assets/disclaimer-v2.svg" alt="Disclaimer — research prototype, not a medical device" width="980">
+<img src="assets/disclaimer-v3.svg" alt="Disclaimer — research prototype, not a medical device" width="980">
 </div>
 
 NeuroPulse is a research prototype for academic study and personal wellness
@@ -370,7 +370,7 @@ redistributed.
 
 <div align="center">
 
-<img src="assets/footer-credit.svg" alt="NeuroPulse — measured honestly, built to generalise" width="980">
+<img src="assets/footer-v3.svg" alt="NeuroPulse — measured honestly, built to generalise" width="980">
 <br>
 <sub>Lead Contributor: Mr Muhammad Ayan Ali · Co-contributor: Umar Nasir · Supervisor: Prof. Didar Hussain</sub>
 
