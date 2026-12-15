@@ -6,7 +6,7 @@
 
 ### A two-agent AI system for physiological stress monitoring — reproduced, audited for data leakage, and advanced.
 
-**Muhammad Ayan Ali &nbsp;·&nbsp; Umar Nasir**
+**Lead Contributor: Mr Muhammad Ayan Ali** &nbsp;·&nbsp; Co-contributor: Umar Nasir
 <br>
 Supervisor: **Prof. Didar Hussain**
 
@@ -346,11 +346,15 @@ Repository citation metadata: [`CITATION.cff`](CITATION.cff)
 
 | | |
 |---|---|
-| **Muhammad Ayan Ali** | Co-author — proposed ensemble, Advance System, applications |
-| **Umar Nasir** | Co-author — proposed ensemble, Advance System, applications |
+| **Mr Muhammad Ayan Ali** | **Lead Contributor** — proposed ensemble, Advance System, applications, evaluation |
+| **Umar Nasir** | Co-contributor — proposed ensemble, Advance System, applications |
 | **Prof. Didar Hussain** | Supervisor |
 
 ## Disclaimer
+
+<div align="center">
+<img src="assets/disclaimer.svg" alt="Disclaimer — research prototype, not a medical device" width="980">
+</div>
 
 NeuroPulse is a research prototype for academic study and personal wellness
 awareness. It is **not a medical device and does not provide a medical
@@ -366,8 +370,8 @@ redistributed.
 
 <div align="center">
 
-<img src="assets/footer-wave.svg" alt="NeuroPulse — measured honestly, built to generalise" width="980">
+<img src="assets/footer-credit.svg" alt="NeuroPulse — measured honestly, built to generalise" width="980">
 <br>
-<sub>Muhammad Ayan Ali & Umar Nasir · Supervisor: Prof. Didar Hussain</sub>
+<sub>Lead Contributor: Mr Muhammad Ayan Ali · Co-contributor: Umar Nasir · Supervisor: Prof. Didar Hussain</sub>
 
 </div>
