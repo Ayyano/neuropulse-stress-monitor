@@ -1,6 +1,6 @@
 <div align="center">
 
-![NeuroPulse — Leakage-Aware Agentic Stress Monitoring](assets/hero-final-v3.svg)
+<picture><source media="(max-width: 640px)" srcset="assets/hero-mobile.svg"><img alt="NeuroPulse — Leakage-Aware Agentic Stress Monitoring" src="assets/hero-final-v3.svg" width="100%"></picture>
 
 ![NeuroPulse principles](assets/typing-v4.svg)
 
@@ -220,7 +220,7 @@ Download: [English MP4](assets/NeuroPulse-Research-Sketchbook-Explainer.mp4) · 
 
 ## 📓 Notebook — anyone can run it
 
-![Notebook — anyone can run it](assets/notebook-v1.svg)
+<picture><source media="(max-width: 640px)" srcset="assets/notebook-mobile.svg"><img alt="Notebook — anyone can run it" src="assets/notebook-v1.svg" width="100%"></picture>
 
 The complete research notebook is included in this repository and runs
 end-to-end on **free Google Colab** — no setup, no paid GPU, no local
