@@ -110,6 +110,13 @@ Three evaluation regimes, reported separately and never mixed:
 
 ## What we contributed
 
+<div align="center">
+<img src="assets/contributions.svg" alt="What we contributed — illustrated summary" width="980">
+</div>
+
+<details>
+<summary><b>Contributions as a table (text version)</b></summary>
+
 | # | Contribution | Why it matters |
 |---|---|---|
 | 1 | **Leakage audit** of the base system | Same pipeline, two regimes — quantifies how much "performance" is participant memorisation |
@@ -118,6 +125,8 @@ Three evaluation regimes, reported separately and never mixed:
 | 4 | **Causal 60s smoothing + training-selected threshold** | Deployable in real time; threshold chosen out-of-fold, never on test data |
 | 5 | **Two production UIs** with 1-page clinical PDF | Streamlit live app + Dash app, Mistral/Ollama summary with labelled non-LLM fallback |
 | 6 | **Full reproducibility package** | Notebooks, scripts, result CSVs, figures and PDF reports — rerun everything in Colab |
+
+</details>
 
 <div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
 
