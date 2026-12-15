@@ -1,6 +1,6 @@
 <div align="center">
 
-![NeuroPulse — Leakage-Aware Agentic Stress Monitoring](assets/hero-animated.svg)
+![NeuroPulse — Leakage-Aware Agentic Stress Monitoring](assets/hero-final.svg)
 
 ![NeuroPulse principles](assets/typing-strip.svg)
 
