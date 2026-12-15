@@ -313,6 +313,10 @@ neuropulse-stress-monitor/
 
 ## Citation
 
+<div align="center">
+<img src="assets/citation.svg" alt="How to cite — base paper, dataset and this repository" width="980">
+</div>
+
 If you use this work, please cite the base paper, the dataset, and this repository:
 
 ```bibtex
