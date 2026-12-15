@@ -208,9 +208,15 @@ detailed advanced research report (Colab-generated PDFs).
 
 ## 🎬 Watch the 3-minute explainer
 
+**🇬🇧 English version (3:01)**
+
 https://github.com/user-attachments/assets/6eaf732d-6786-4993-bb5f-4da6a4696580
 
-**▶ NeuroPulse Research Sketchbook (3:01)** — [download the MP4](assets/NeuroPulse-Research-Sketchbook-Explainer.mp4) — a hand-sketched animated walkthrough by Muhammad Ayan Ali: the base paper's 97% claim, the leakage audit (+16.24 points of pure protocol inflation), our upgrades, ablation proof, head-to-head comparison on 11 unseen participants, and the complete two-agent system. Start here if you want to understand the project before reading the code.
+**🇵🇰 Urdu + English voiceover version (3:07)** — Urdu explanation, English numbers and technical terms
+
+https://github.com/user-attachments/assets/56e9f541-51d8-4750-8769-e5ec0fb3d279
+
+Download: [English MP4](assets/NeuroPulse-Research-Sketchbook-Explainer.mp4) · [Urdu+English MP4](assets/NeuroPulse-Explainer-Urdu-English.mp4) — a hand-sketched animated walkthrough by Muhammad Ayan Ali: the base paper's 97% claim, the leakage audit (+16.24 points of pure protocol inflation), our upgrades, ablation proof, head-to-head comparison on 11 unseen participants, and the complete two-agent system. Start here if you want to understand the project before reading the code.
 
 ## 📓 Notebook — anyone can run it
 
