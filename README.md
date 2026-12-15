@@ -1,6 +1,8 @@
 <div align="center">
 
-![NeuroPulse — Leakage-Aware Agentic Stress Monitoring](assets/hero-banner.svg)
+![NeuroPulse — Leakage-Aware Agentic Stress Monitoring](assets/hero-animated.svg)
+
+![NeuroPulse principles](assets/typing.svg)
 
 ### A two-agent AI system for physiological stress monitoring — reproduced, audited for data leakage, and advanced.
 
@@ -50,6 +52,8 @@ leakage-free evaluation, contributes a tuned-XGBoost soft-voting ensemble,
 and extends it into a multimodal Advance System — with every number
 computed by the included code, none hand-typed.
 
+<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
+
 ## At a glance
 
 | | |
@@ -60,6 +64,8 @@ computed by the included code, none hand-typed.
 | 📈 **Advance System** | HR + RR + EDA + TEMP, personalised baseline deltas, soft voting, causal smoothing |
 | 🏆 **Best leakage-free** | **F1 0.452 · ROC-AUC 0.631** — ahead of base-paper RF on *every* metric |
 | 🚀 **Deliverables** | Live Streamlit app · Dash clinical UI · Colab notebooks · PDF reports · raw result CSVs |
+
+<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
 
 ## Headline results
 
@@ -74,7 +80,7 @@ Three evaluation regimes, reported separately and never mixed:
 | Personalised within-participant (mean) | Random Forest / ExtraTrees | 92.10% / 92.19% | — | — | 0.877 / 0.878 | 0.970 |
 
 <div align="center">
-<img src="assets/results-overview.svg" alt="Leakage-free results overview" width="820">
+<img src="assets/stats-animated.svg" alt="Animated leakage-free ROC-AUC comparison" width="980">
 </div>
 
 > [!NOTE]
@@ -87,6 +93,8 @@ Three evaluation regimes, reported separately and never mixed:
 > Full tables: [`docs/RESULTS.md`](docs/RESULTS.md) ·
 > raw values: [`results/all_experiment_results.csv`](results/all_experiment_results.csv)
 
+<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
+
 ## What we contributed
 
 | # | Contribution | Why it matters |
@@ -97,6 +105,8 @@ Three evaluation regimes, reported separately and never mixed:
 | 4 | **Causal 60s smoothing + training-selected threshold** | Deployable in real time; threshold chosen out-of-fold, never on test data |
 | 5 | **Two production UIs** with 1-page clinical PDF | Streamlit live app + Dash app, Mistral/Ollama summary with labelled non-LLM fallback |
 | 6 | **Full reproducibility package** | Notebooks, scripts, result CSVs, figures and PDF reports — rerun everything in Colab |
+
+<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
 
 ## System architecture
 
@@ -125,6 +135,8 @@ Base and proposed systems use HR + RR exactly as in the base paper.
 EDA/TEMP, baseline deltas, causal smoothing and the training-selected
 threshold belong **only** to the Advance System.
 
+<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
+
 ## Live application
 
 **[▶ neuropulse-stress-monitorg.streamlit.app](https://neuropulse-stress-monitorg.streamlit.app)**
@@ -135,6 +147,8 @@ threshold belong **only** to the Advance System.
 
 > The deployed app serves the proposed HR/RR system. The multimodal Advance
 > System is evaluated in the notebooks and reports.
+
+<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
 
 ## Evidence gallery
 
@@ -154,6 +168,8 @@ threshold belong **only** to the Advance System.
 
 📄 Full reports: [`reports/`](reports/) — Base vs Advance comparison and the
 detailed advanced research report (Colab-generated PDFs).
+
+<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
 
 ## Quick start
 
@@ -219,6 +235,8 @@ neuropulse-stress-monitor/
 - [ ] On-device / wearable streaming inference
 - [ ] External validation on an independent cohort
 
+<div align="center"><img src="assets/divider.svg" alt="" width="980"></div>
+
 ## Citation
 
 If you use this work, please cite the base paper, the dataset, and this repository:
@@ -270,7 +288,7 @@ redistributed.
 
 <div align="center">
 
-**NeuroPulse** — measured honestly, built to generalise.
+<img src="assets/footer-wave.svg" alt="NeuroPulse — measured honestly, built to generalise" width="980">
 <br>
 <sub>Muhammad Ayan Ali & Umar Nasir · Supervisor: Prof. Didar Hussain</sub>
 
