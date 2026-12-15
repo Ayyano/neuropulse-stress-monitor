@@ -262,6 +262,13 @@ Details and expected outputs: [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.m
 
 ## Repository structure
 
+<div align="center">
+<img src="assets/repo-map.svg" alt="Repository map — where everything lives" width="980">
+</div>
+
+<details>
+<summary><b>Full file tree (text version)</b></summary>
+
 ```text
 neuropulse-stress-monitor/
 ├── app.py                  # Streamlit live app (entrypoint)
@@ -278,6 +285,8 @@ neuropulse-stress-monitor/
 ├── CITATION.cff
 └── LICENSE
 ```
+
+</details>
 
 ## Documentation
 
